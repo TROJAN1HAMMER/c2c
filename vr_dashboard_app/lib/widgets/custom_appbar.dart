@@ -19,6 +19,7 @@ class CustomAppBar extends StatelessWidget implements PreferredSizeWidget {
           letterSpacing: 1.5,
         ),
       ),
+      automaticallyImplyLeading: false, 
     );
   }
 
